@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tareas - Prueba Técnica</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>Mis Tareas 📝</h1>
+    </header>
+
+    <main>
+        <section class="input-section">
+            <form id="todo-form">
+                <input type="text" id="todo-input" placeholder="¿Qué necesitas hacer hoy?" autocomplete="off">
+                <button type="submit" class="btn-add">Agregar</button>
+            </form>
+        </section>
+
+        <section class="filter-section">
+            <button class="filter-btn active" data-filter="all">Todas</button>
+            <button class="filter-btn" data-filter="pending">Pendientes</button>
+            <button class="filter-btn" data-filter="completed">Completadas</button>
+        </section>
+
+        <section class="list-section">
+            <ul id="todo-list">
+                </ul>
+        </section>
+        
+        <div class="stats">
+            <span id="count-label">0 tareas pendientes</span>
+        </div>
+    </main>
+
+    <footer>
+        <p>Desarrollado por Edgar Ortega Cabrera - 2026</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
